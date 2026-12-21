@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · Micro Bakery by BevilLicious</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Micro Bakery by BevilLicious, including account data, orders, photos, notifications, payments, and deletion."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>Micro Bakery by BevilLicious</h1>
+        <p>Last updated: December 20, 2026</p>
+        <nav class="nav" aria-label="Site">
+          <a class="secondary" href="./index.html">Home</a>
+          <a href="./support.html">Support &amp; account deletion</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <p>
+          This policy describes what Micro Bakery by BevilLicious collects, why it is collected, and how to
+          ask for deletion. The app is a multi-bakery ordering tool. Customers place pickup or delivery
+          orders. Bakers run a storefront, menu, and order queue.
+        </p>
+        <p>
+          The app does not show ads, does not sell personal data, and does not use advertising or analytics
+          trackers.
+        </p>
+
+        <h2>Information we collect</h2>
+        <ul>
+          <li>
+            <strong>Account email and password.</strong> Sign-in uses Supabase Auth. The account email is
+            stored with the profile so the bakery and customer can be identified.
+          </li>
+          <li>
+            <strong>Name, phone, and role.</strong> Sign-up stores the name entered in the app, an optional
+            phone number, and whether the account is a customer or a baker.
+          </li>
+          <li>
+            <strong>Customer name, address, and phone.</strong> A customer must save these before ordering.
+            They prefill checkout and are copied onto each order so the bakery can fulfill pickup or
+            delivery.
+          </li>
+          <li>
+            <strong>Delivery address and map coordinates.</strong> Delivery orders store the address and the
+            latitude and longitude used to check the bakery’s delivery radius.
+          </li>
+          <li>
+            <strong>Order details.</strong> Items, quantities, notes, pickup or delivery window, payment
+            method, and paid or unpaid status.
+          </li>
+          <li>
+            <strong>Bakery storefront details.</strong> A baker may save a bakery name, kitchen address,
+            public address, website, email, phone, payment handles or links, hours, lead time, and delivery
+            radius.
+          </li>
+          <li>
+            <strong>Optional bakery logos and menu photos.</strong> A baker can choose photos from the
+            device photo library. Those images are uploaded to Supabase Storage and shown on the storefront
+            or menu.
+          </li>
+          <li>
+            <strong>Push notification tokens.</strong> If alerts are allowed, the app stores an Expo push
+            token so order updates can be delivered to that device.
+          </li>
+        </ul>
+
+        <h2>How the information is used</h2>
+        <ul>
+          <li>Create and sign in to an account.</li>
+          <li>Show the selected bakery’s menu, hours, and contact details.</li>
+          <li>Place, fulfill, and track pickup or delivery orders.</li>
+          <li>Check whether a delivery address is inside the bakery’s radius.</li>
+          <li>Send order-status alerts when notifications are enabled.</li>
+          <li>Let a baker publish a logo or menu photo.</li>
+        </ul>
+
+        <h2>Payments</h2>
+        <p>
+          The app does not collect card numbers. A bakery may offer cash, Venmo, Zelle, Cash App, Square,
+          PayPal, a Stripe Payment Link, or Stripe Connect checkout. Hosted payment links open the baker’s
+          own payment page. Stripe Connect checkout opens Stripe in the browser. Stripe processes card,
+          Apple Pay, or Google Pay details on Stripe’s pages. The app stores payment method, paid or unpaid
+          status, and Stripe session identifiers when automatic card checkout is used.
+        </p>
+
+        <h2>Service providers</h2>
+        <ul>
+          <li><strong>Supabase</strong> hosts accounts, the database, photo storage, and server functions.</li>
+          <li><strong>Expo</strong> delivers push notifications when a device token is registered.</li>
+          <li>
+            <strong>OpenStreetMap Nominatim</strong> looks up a typed address so the app can measure
+            straight-line distance from the bakery kitchen. The lookup sends the address text, not the
+            phone’s GPS location. The app does not request location permission.
+          </li>
+          <li>
+            <strong>Stripe</strong> and any payment app or site the baker configures process payments
+            outside the bakery’s order screens.
+          </li>
+        </ul>
+
+        <h2>Demo Mode</h2>
+        <p>
+          If Supabase is not configured, the app can run in Demo Mode with sample bakeries. Demo orders and
+          profile details stay on the device.
+        </p>
+
+        <h2>Photo library and notifications</h2>
+        <p>
+          Photo library access is used only when a baker chooses a logo or menu photo. Notification
+          permission is used only for order alerts. Camera, microphone, and device location permissions are
+          not requested.
+        </p>
+
+        <h2>Who can see order information</h2>
+        <p>
+          A customer can read their own profile, orders, and alerts. A baker can read the orders, contact
+          details, and delivery addresses for their own bakery so they can fulfill those orders. Public
+          storefront details such as the bakery name, logo, menu, and published contact information are
+          visible to customers of that bakery.
+        </p>
+
+        <h2>Account and data deletion</h2>
+        <p>
+          You can ask for your account and associated personal data to be deleted. Open the
+          <a href="./support.html">Support &amp; account deletion</a> page and send a request that includes
+          the email address on the account. After the request is verified, the account profile, saved
+          customer contact details, push tokens, and in-app alerts are deleted. Order records needed by a
+          bakery to complete or document a sale may be retained with the customer account unlinked, or
+          deleted when the bakery no longer needs them.
+        </p>
+        <p>
+          You can also update the saved customer name, address, and phone in the app on the Account screen,
+          and a baker can replace or remove a logo or menu photo in bakery settings or the menu editor.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          The app is intended for bakery customers and bakers. It is not directed at children under 13, and
+          it does not knowingly collect personal information from children under 13.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Privacy questions and deletion requests go through the
+          <a href="./support.html">Support &amp; account deletion</a> page. Use the developer email shown on
+          the Google Play listing for Micro Bakery by BevilLicious, and include the account email.
+        </p>
+      </section>
+
+      <footer>Micro Bakery by BevilLicious</footer>
+    </main>
+  </body>
+</html>
