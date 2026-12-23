@@ -190,4 +190,6 @@
   } else {
     init();
   }
+
+  window.addEventListener("hashchange", init);
 })();
