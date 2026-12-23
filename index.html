@@ -4,12 +4,53 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Micro Bakery by BevilLicious</title>
+    <link rel="stylesheet" href="./auth-landing.css" />
+    <script>
+      (function () {
+        var signal = (window.location.hash || "") + (window.location.search || "");
+        if (
+          /(?:^|[?#&])(access_token|refresh_token|error|error_code|error_description|code|token_hash|type)=/.test(
+            signal
+          )
+        ) {
+          document.documentElement.classList.add("auth-pending");
+        }
+      })();
+    </script>
   </head>
   <body>
-    <h1>Micro Bakery by BevilLicious</h1>
-    <ul>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="support.html">Support &amp; Account Deletion</a></li>
-    </ul>
+    <div id="auth-landing" class="auth-landing-shell" hidden>
+      <section
+        id="auth-card"
+        class="auth-card"
+        role="status"
+        aria-live="polite"
+        aria-labelledby="auth-title"
+      >
+        <div id="auth-status-icon" class="auth-status-icon" aria-hidden="true">✓</div>
+        <p id="auth-eyebrow" class="eyebrow">Account verified</p>
+        <h2 id="auth-title">Email confirmed!</h2>
+        <p id="auth-body">
+          Your account is verified. You can now return to Micro Bakery by BevilLicious to sign in.
+        </p>
+        <div class="auth-actions">
+          <a id="auth-open-app" class="button" href="bevillicious://">Open Micro Bakery by BevilLicious</a>
+        </div>
+        <p class="auth-note">
+          If the button doesn't open the app on this device, switch back to Micro Bakery by
+          BevilLicious and sign in.
+        </p>
+      </section>
+    </div>
+
+    <div class="auth-home">
+      <h1>Micro Bakery by BevilLicious</h1>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="support.html">Support &amp; Account Deletion</a></li>
+      </ul>
+    </div>
+
+    <script src="./auth-redirect.js"></script>
   </body>
 </html>
